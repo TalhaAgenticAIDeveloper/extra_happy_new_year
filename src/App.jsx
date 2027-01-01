@@ -22,7 +22,6 @@ import Scene1Universe from './scenes/Scene1Universe.jsx';
 import Scene2UniverseOfLove from './scenes/Scene2UniverseOfLove.jsx';
 import Scene3Letter from './scenes/Scene3Letter.jsx';
 import Scene4Promises from './scenes/Scene4Promises.jsx';
-import SceneOurPhotos from './scenes/SceneOurPhotos.jsx';
 import Scene5FutureMoments from './scenes/Scene5FutureMoments.jsx';
 import Scene6JarOfNotes from './scenes/Scene6JarOfNotes.jsx';
 import Scene7Fireworks from './scenes/Scene7Fireworks.jsx';
@@ -126,7 +125,7 @@ export default function App() {
     }
 
     // Subtle music ducking during intimate letter scenes (Scene 3 Letter & Final Letter)
-    const isLetter = sceneIndex === 2 || sceneIndex === 8;
+    const isLetter = sceneIndex === 2 || sceneIndex === 7;
     audioEngine.setDucked(isLetter);
   }, [sceneIndex, soundChoice]);
 
@@ -391,17 +390,17 @@ export default function App() {
               {sceneIndex !== 1 && (
               <motion.section
                 key={`scene-${sceneIndex}`}
-                initial={{ opacity: sceneIndex === 7 ? 1 : sceneIndex === 0 ? 1 : 0 }}
+                initial={{ opacity: sceneIndex === 6 ? 1 : sceneIndex === 0 ? 1 : 0 }}
                 animate={{ opacity: 1 }}
                 exit={{
                   opacity: 0,
                   transition: {
-                    duration: sceneIndex === 6 ? 0.08 : sceneIndex === 0 ? 0.01 : 0.85,
+                    duration: sceneIndex === 5 ? 0.08 : sceneIndex === 0 ? 0.01 : 0.85,
                     ease: [0.22, 1, 0.36, 1],
                   },
                 }}
                 transition={{
-                  duration: sceneIndex === 7 ? 0.18 : 0.85,
+                  duration: sceneIndex === 6 ? 0.18 : 0.85,
                   ease: [0.22, 1, 0.36, 1],
                 }}
                 className={sceneIndex === 0 ? 'h-full w-full' : 'relative z-20 h-full w-full'}
@@ -439,7 +438,7 @@ export default function App() {
                 )}
 
                 {sceneIndex === 4 && (
-                  <SceneOurPhotos
+                  <Scene5FutureMoments
                     isPaused={isPaused}
                     onComplete={() => setSceneIndex(5)}
                     onMarkReady={handleMarkReady}
@@ -447,33 +446,25 @@ export default function App() {
                 )}
 
                 {sceneIndex === 5 && (
-                  <Scene5FutureMoments
+                  <Scene6JarOfNotes
                     isPaused={isPaused}
+                    openedNotes={openedNotes}
+                    onOpenNote={handleOpenNote}
+                    collectedStars={collectedStars}
                     onComplete={() => setSceneIndex(6)}
                     onMarkReady={handleMarkReady}
                   />
                 )}
 
                 {sceneIndex === 6 && (
-                  <Scene6JarOfNotes
+                  <Scene7Fireworks
                     isPaused={isPaused}
-                    openedNotes={openedNotes}
-                    onOpenNote={handleOpenNote}
-                    collectedStars={collectedStars}
                     onComplete={() => setSceneIndex(7)}
                     onMarkReady={handleMarkReady}
                   />
                 )}
 
                 {sceneIndex === 7 && (
-                  <Scene7Fireworks
-                    isPaused={isPaused}
-                    onComplete={() => setSceneIndex(8)}
-                    onMarkReady={handleMarkReady}
-                  />
-                )}
-
-                {sceneIndex === 8 && (
                   <Scene8FinalLetter
                     isPaused={isPaused}
                     onReplay={handleReplay}

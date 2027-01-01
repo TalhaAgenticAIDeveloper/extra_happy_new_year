@@ -16,15 +16,13 @@ const SCENE_GRADIENTS = [
   'radial-gradient(circle at 50% 50%, rgba(235, 145, 162, 0.18), transparent 50%), linear-gradient(180deg, rgba(16,6,30,0.58) 0%, rgba(40,16,54,0.46) 52%, rgba(20,7,32,0.64) 100%)',
   // 3: Promises
   'radial-gradient(circle at 76% 16%, rgba(245, 232, 205, 0.18), transparent 34%), radial-gradient(circle at 50% 88%, rgba(78, 52, 128, 0.34), transparent 52%), linear-gradient(180deg, rgba(9,6,26,0.58) 0%, rgba(23,16,54,0.48) 52%, rgba(18,16,40,0.66) 100%)',
-  // 4: Hum Dono (Our Photos)
-  'radial-gradient(circle at 50% 44%, rgba(247, 168, 196, 0.2), transparent 48%), linear-gradient(180deg, rgba(14,5,28,0.56) 0%, rgba(38,14,54,0.44) 54%, rgba(18,7,32,0.62) 100%)',
-  // 5: Future Moments
+  // 4: Future Moments
   'radial-gradient(circle at 50% 78%, rgba(245, 186, 168, 0.16), transparent 48%), linear-gradient(180deg, rgba(12,6,28,0.58) 0%, rgba(32,14,54,0.48) 56%, rgba(26,14,42,0.64) 100%)',
-  // 6: Jar of Little Notes
+  // 5: Jar of Little Notes
   'radial-gradient(circle at 50% 54%, rgba(245, 208, 144, 0.18), transparent 46%), linear-gradient(180deg, rgba(14,5,30,0.58) 0%, rgba(34,14,52,0.46) 55%, rgba(20,7,34,0.64) 100%)',
-  // 7: Fireworks
+  // 6: Fireworks
   'radial-gradient(circle at 50% 28%, rgba(108, 46, 148, 0.18), transparent 48%), linear-gradient(180deg, rgba(5,2,16,0.62) 0%, rgba(16,7,36,0.5) 58%, rgba(22,10,38,0.68) 100%)',
-  // 8: Final Letter
+  // 7: Final Letter
   'radial-gradient(circle at 50% 42%, rgba(247, 168, 196, 0.24), transparent 48%), linear-gradient(180deg, rgba(20,7,36,0.58) 0%, rgba(48,20,66,0.46) 50%, rgba(28,11,44,0.64) 100%)',
 ];
 
@@ -46,7 +44,7 @@ export default function AmbientBackdrop({ sceneIndex }) {
 
   return (
     <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#070312]">
-      {/* Background photo appears ONLY after Scene 1 (scenes 2..9), never during loading or opening */}
+      {/* Background photo appears ONLY after Scene 1 (scenes 2..8), never during loading or opening */}
       {bgPhoto && sceneIndex > 0 && (
         <img
           src={bgPhoto}
@@ -54,7 +52,7 @@ export default function AmbientBackdrop({ sceneIndex }) {
           aria-hidden="true"
           className="absolute inset-0 h-full w-full scale-105 object-cover object-center transition-opacity duration-1000"
           style={{
-            opacity: sceneIndex === 7 ? 0.46 : 0.62,
+            opacity: sceneIndex === 6 ? 0.46 : 0.62,
             filter: 'blur(1.2px) saturate(1.04) brightness(0.88)',
           }}
         />

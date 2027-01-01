@@ -12,8 +12,8 @@
 export const CONTENT = {
   // === PERSONALISATION ===
   appTitle: 'A Little Universe Made Just For You',
-  herNickname: 'Hafsa',
-  myName: 'Talha',
+  herNickname: 'Hadia',
+  myName: 'Taimoor',
   targetYear: 2027,
 
   // === CONTACT & SHARING ===
@@ -23,10 +23,7 @@ export const CONTENT = {
   whatsappWishPrefix: 'My New Year 2027 wish for us ✨:\n',
 
   // Optional photo memories (real photos wired into /public/photos/).
-  photos: [
-    { src: '/photos/couple-together.jpg', caption: 'Meri duniya ki sabse khoobsurat tasveer.' },
-    { src: '/photos/couple-hand.jpg', caption: 'Aur yeh haath… hamesha isi tarah thaam kar rakhna hai.' },
-  ],
+  photos: [],
 
   // === MEDIA PATHS ===
   media: {
@@ -68,7 +65,6 @@ export const CONTENT = {
     universe: 50,
     letter: 60,
     promises: 55,
-    ourPhotos: 16,
     futureMoments: 55,
     notesJar: 30,
     fireworks: 45,
@@ -81,29 +77,11 @@ export const CONTENT = {
     { id: 'universe', key: 'universe', title: 'The Universe of Love', short: 'Love' },
     { id: 'letter', key: 'letter', title: 'A Letter From My Heart', short: 'Letter' },
     { id: 'promises', key: 'promises', title: 'Our Little Promises', short: 'Promises' },
-    { id: 'ourPhotos', key: 'ourPhotos', title: 'Hum Dono', short: 'Us' },
     { id: 'futureMoments', key: 'futureMoments', title: 'The Memory of Tomorrow', short: 'Tomorrow' },
     { id: 'notesJar', key: 'notesJar', title: 'A Jar of Little Notes', short: 'Notes' },
     { id: 'fireworks', key: 'fireworks', title: 'New Year Celebration', short: '2027' },
     { id: 'finalLetter', key: 'finalLetter', title: 'The Final Letter', short: 'Forever' },
   ],
-
-  // === DEDICATED PHOTO SCENE (uses the other 2 real photos) ===
-  ourPhotos: {
-    heading: 'Hum Dono',
-    slides: [
-      {
-        src: '/photos/couple-together.jpg',
-        eyebrow: 'Always Us',
-        caption: 'Meri duniya ki sabse khoobsurat tasveer.',
-      },
-      {
-        src: '/photos/couple-hand.jpg',
-        eyebrow: 'Forever',
-        caption: 'Aur yeh haath… hamesha isi tarah thaam kar rakhna hai.',
-      },
-    ],
-  },
 
   // === LOCK SCREEN COPY (used only when features.lockUntilNewYear = true) ===
   lockScreen: {
@@ -243,7 +221,7 @@ Aur aaj main chahta hoon ke naye saal ki shuruaat tumhare chehre par ek pyari si
   scene7: {
     countdownStart: 3,
     yearLabel: '2027',
-    heading: 'HAPPY NEW YEAR, MY FUTURE WIFE HAFSA ❤️',
+    heading: 'HAPPY NEW YEAR, MY FUTURE WIFE HADIA ❤️',
     subheading: 'Another year, another 365 opportunities to love you even more.',
     hint: 'Tap anywhere in the sky to launch fireworks ✨',
     continueLabel: 'One last letter for you',
@@ -265,7 +243,7 @@ Happy New Year, meri jaan.
 
 With all my love,
 Your future husband ❤️`,
-    signature: 'Talha',
+    signature: 'Taimoor',
     closingLine: 'To many more beautiful beginnings... ❤️',
     replayButton: 'Replay our universe',
     scenesButton: 'Choose a scene',
